@@ -1,0 +1,15 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.env
+
+# Harvest output directories (local run artifacts - not the pre-collected data)
+ai_resources*/
+# Keep qgis_plugin_ai_resources/ — that's the pre-harvested data meant for publishing
